@@ -8,7 +8,7 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 1200'%3E%3Crect width='1200' height='1200' rx='260' fill='%232440E0'/%3E%3Crect x='210' y='210' width='780' height='210' rx='56' fill='%23fff'/%3E%3Crect x='210' y='495' width='780' height='210' rx='56' fill='%23fff'/%3E%3Crect x='210' y='780' width='495' height='210' rx='56' fill='%23fff'/%3E%3Crect x='780' y='780' width='210' height='210' rx='56' fill='%23FFC531'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Sora:wght@600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Schibsted+Grotesk:wght@700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet" />
   <style>
     :root {
       --cobalt: #2440E0;
@@ -22,7 +22,7 @@
       --border: #D9DEF5;
       --white: #FFFFFF;
       --dl-ink: #17140F;
-      --dl-paper: #F6F3EC;
+      --dl-paper: #F3EFE6;
       --dl-gold: #E6CB86;
       --dl-silver: #CFCCC4;
       --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -47,7 +47,7 @@
     .brand:hover { color: var(--white); }
     .brand span { font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
     .byline { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--on-cobalt); }
-    .byline .dl { font-family: Sora, sans-serif; color: var(--white); }
+    .byline .dl { font-family: 'Schibsted Grotesk', sans-serif; font-weight: 700; letter-spacing: -0.02em; color: var(--white); }
 
     /* Hero */
     .hero { background: var(--cobalt); color: var(--white); }
@@ -124,8 +124,8 @@
     .site-footer { background: var(--dl-ink); color: var(--dl-paper); }
     .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; padding-top: 40px; padding-bottom: 40px; }
     .dl-brand { display: flex; align-items: center; gap: 16px; }
-    .dl-name { font-family: Sora, sans-serif; font-size: 22px; font-weight: 600; letter-spacing: -0.4px; line-height: 1.1; }
-    .dl-tag { font-family: var(--mono); font-size: 11px; letter-spacing: 0.32em; color: var(--dl-gold); line-height: 1.4; margin-top: 4px; }
+    .dl-name { font-family: 'Schibsted Grotesk', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: -0.035em; line-height: 1.1; }
+    .dl-tag { font-size: 14px; font-weight: 500; color: var(--dl-silver); line-height: 1.4; margin-top: 4px; }
     .site-footer p { margin: 0; max-width: 520px; font-size: 14px; font-weight: 500; line-height: 1.6; color: var(--dl-silver); }
 
     @media (max-width: 920px) {
@@ -159,7 +159,7 @@
       </a>
       <div class="byline">
         <span>by</span>
-        <svg width="22" height="22" viewBox="0 0 100 100" aria-hidden="true"><rect x="20" y="14" width="10" height="72" fill="#FFFFFF"/><rect x="20" y="76" width="62" height="10" fill="#FFFFFF"/><path d="M25 19 H46 A24 24 0 0 1 46 67 H25" fill="none" stroke="#FFFFFF" stroke-width="10"/><circle cx="46" cy="43" r="9" fill="#E6CB86"/></svg>
+        <svg width="30" height="24" viewBox="6 8 106 84" aria-hidden="true"><path d="M16 18H50A32 32 0 0 1 77.7 66H102V82H16ZM32 34H50A16 16 0 0 1 50 66H32Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M35 66A10 10 0 0 1 55 66Z" fill="#E6CB86"/></svg>
         <span class="dl">DL Studio</span>
       </div>
     </div>
@@ -373,10 +373,10 @@
   <footer class="site-footer">
     <div class="wrap">
       <div class="dl-brand">
-        <svg width="44" height="44" viewBox="0 0 100 100" aria-hidden="true"><rect x="20" y="14" width="10" height="72" fill="#F6F3EC"/><rect x="20" y="76" width="62" height="10" fill="#F6F3EC"/><path d="M25 19 H46 A24 24 0 0 1 46 67 H25" fill="none" stroke="#F6F3EC" stroke-width="10"/><circle cx="46" cy="43" r="9" fill="#E6CB86"/></svg>
+        <svg width="56" height="42" viewBox="6 8 106 84" aria-hidden="true"><path d="M16 18H50A32 32 0 0 1 77.7 66H102V82H16ZM32 34H50A16 16 0 0 1 50 66H32Z" fill="#F3EFE6" fill-rule="evenodd"/><path d="M35 66A10 10 0 0 1 55 66Z" fill="#E6CB86"/></svg>
         <div>
           <div class="dl-name">DL Studio</div>
-          <div class="dl-tag">SHOPIFY APPS · THEMES</div>
+          <div class="dl-tag">Shopify apps &amp; themes</div>
         </div>
       </div>
       <p>© 2026 DL Studio. TidyStack is an independent app and is not affiliated with or endorsed by Shopify Inc.</p>

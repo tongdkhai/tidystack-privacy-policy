@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy Policy – TidyStack</title>
-  <meta name="description" content="Privacy Policy for TidyStack, a free Shopify app by DL Studio for bulk product title, tag, and sale collection cleanup." />
+  <meta name="description" content="Privacy Policy for TidyStack, a free Shopify app by DL Studio that keeps a Sale collection in sync with your active discounts and bulk edits product tags." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 1200'%3E%3Crect width='1200' height='1200' rx='260' fill='%232440E0'/%3E%3Crect x='210' y='210' width='780' height='210' rx='56' fill='%23fff'/%3E%3Crect x='210' y='495' width='780' height='210' rx='56' fill='%23fff'/%3E%3Crect x='210' y='780' width='495' height='210' rx='56' fill='%23fff'/%3E%3Crect x='780' y='780' width='210' height='210' rx='56' fill='%23FFC531'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -28,81 +28,94 @@
       --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
     }
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: var(--mist); color: var(--ink); font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
-    a { color: var(--cobalt); }
+    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+    body { margin: 0; background: var(--white); color: var(--ink); font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    a { color: var(--cobalt); text-underline-offset: 3px; }
     a:hover { color: var(--cobalt-deep); }
+    :focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; border-radius: 4px; }
     strong { font-weight: 700; }
-    code { font-family: var(--mono); font-size: .85em; color: var(--cobalt-deep); }
-    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
-    .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); }
+    code { font-family: var(--mono); font-size: .84em; color: var(--cobalt-deep); background: var(--mist); padding: 1px 6px; border-radius: 6px; }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    .skip { position: absolute; left: -9999px; top: 8px; background: var(--signal); color: var(--ink); padding: 8px 14px; border-radius: 8px; font-weight: 700; z-index: 10; }
+    .skip:focus { left: 8px; }
+    .eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
 
     /* Header */
-    .site-header { background: var(--white); border-bottom: 1px solid var(--border); }
-    .site-header .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
-    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
-    .brand:hover { color: var(--ink); }
-    .brand span { font-size: 24px; font-weight: 800; letter-spacing: -0.6px; }
-    .byline { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: var(--muted); }
-    .byline .dl { font-family: Sora, sans-serif; font-weight: 600; color: var(--dl-ink); }
+    .site-header { background: var(--cobalt); color: var(--white); }
+    .site-header .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding-top: 20px; padding-bottom: 20px; border-bottom: 1px solid rgba(255,255,255,.18); }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--white); }
+    .brand:hover { color: var(--white); }
+    .brand span { font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
+    .byline { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--on-cobalt); }
+    .byline .dl { font-family: Sora, sans-serif; color: var(--white); }
 
     /* Hero */
     .hero { background: var(--cobalt); color: var(--white); }
-    .hero .wrap { display: flex; flex-direction: column; gap: 36px; padding-top: 72px; padding-bottom: 64px; }
-    .hero-text { display: flex; flex-direction: column; gap: 16px; max-width: 760px; }
-    .pill { align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; line-height: 1.4; color: var(--ink); background: var(--signal); border-radius: 999px; padding: 6px 14px; }
-    .hero h1 { margin: 0; font-size: clamp(42px, 7vw, 64px); font-weight: 800; line-height: 1.05; letter-spacing: -2px; }
-    .hero .lede { margin: 0; font-size: 21px; font-weight: 500; line-height: 1.5; color: var(--on-cobalt); }
-    .hero .dates { margin: 0; font-size: 15px; font-weight: 600; color: var(--on-cobalt); }
-    .summary { background: var(--white); color: var(--ink); border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 24px; }
-    .summary p { margin: 6px 0 0; font-size: 19px; font-weight: 600; line-height: 1.5; }
-    .highlights { display: flex; flex-wrap: wrap; gap: 16px; }
-    .highlight { flex: 1 1 220px; background: var(--mist); border-radius: 18px; padding: 20px 22px; display: flex; gap: 14px; align-items: flex-start; }
-    .highlight svg { flex-shrink: 0; }
-    .highlight b { display: block; font-size: 17px; font-weight: 800; }
-    .highlight span { display: block; font-size: 15px; font-weight: 500; line-height: 1.5; color: var(--muted); }
+    .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; padding-top: 64px; padding-bottom: 80px; }
+    .hero .eyebrow { color: var(--signal); }
+    .hero h1 { margin: 14px 0 18px; font-size: clamp(40px, 5.6vw, 62px); font-weight: 800; line-height: 1.04; letter-spacing: -2px; }
+    .hero .lede { margin: 0; max-width: 520px; font-size: 20px; font-weight: 500; line-height: 1.55; color: var(--on-cobalt); }
+    .dates { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 28px 0 0; font-family: var(--mono); font-size: 13px; color: var(--on-cobalt); }
+    .dates b { color: var(--white); font-weight: 500; }
+
+    /* The TidyStack mark, unpacked: three bars and the yellow square, each carrying one fact. */
+    .stack { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin: 0; padding: 0; list-style: none; }
+    .stack li { background: var(--white); color: var(--ink); border-radius: 20px; padding: 18px 22px; grid-column: 1 / -1; display: flex; flex-direction: column; gap: 2px; }
+    .stack li.short { grid-column: 1 / 3; }
+    .stack li.dot { grid-column: 3 / 4; background: var(--signal); }
+    .stack .k { font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+    .stack li.dot .k { color: var(--ink); }
+    .stack b { font-size: 18px; font-weight: 800; line-height: 1.35; }
+    .stack span:last-child { font-size: 15px; font-weight: 500; line-height: 1.5; color: var(--muted); }
+    .stack li.dot span:last-child { color: var(--ink); }
 
     /* Layout */
-    .layout { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; padding-top: 56px; padding-bottom: 80px; }
-    .toc { flex: 1 1 240px; background: var(--white); border: 1px solid var(--border); border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 4px; font-size: 15px; font-weight: 600; line-height: 1.4; }
-    .toc .eyebrow { padding: 0 10px 10px; }
-    .toc a { text-decoration: none; color: var(--ink); padding: 8px 10px; border-radius: 10px; }
-    .toc a:hover { background: var(--mist); color: var(--cobalt); }
-    .content { flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
-    @media (min-width: 900px) { .toc { position: sticky; top: 24px; } }
+    .layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 64px; align-items: start; padding-top: 64px; padding-bottom: 96px; }
+    .toc { position: sticky; top: 24px; display: flex; flex-direction: column; font-size: 14px; font-weight: 600; line-height: 1.35; }
+    .toc .eyebrow { margin-bottom: 12px; }
+    .toc a { display: flex; gap: 10px; text-decoration: none; color: var(--muted); padding: 7px 0 7px 14px; border-left: 2px solid var(--border); }
+    .toc a span { font-family: var(--mono); font-weight: 500; font-size: 12px; color: var(--cobalt); padding-top: 1px; }
+    .toc a:hover { color: var(--ink); border-left-color: var(--cobalt); }
+    .content { max-width: 760px; }
+    .intro { font-size: 19px; line-height: 1.65; padding-bottom: 40px; border-bottom: 1px solid var(--border); }
+    .intro p { margin: 0 0 14px; }
+    .intro p:last-child { margin: 0; }
 
-    /* Section cards */
-    .card { background: var(--white); border: 1px solid var(--border); border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 14px; scroll-margin-top: 24px; }
-    .card p, .card ul, .card h3 { margin: 0; }
-    .card ul { padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
-    .card h3 { margin-top: 8px; font-size: 19px; font-weight: 800; }
-    .card-head { display: flex; align-items: center; gap: 14px; }
-    .card-head h2 { margin: 0; font-size: 26px; font-weight: 800; line-height: 1.25; letter-spacing: -0.5px; }
-    .num { width: 40px; height: 40px; flex-shrink: 0; border-radius: 12px; background: var(--cobalt); color: var(--white); font-size: 17px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
-    .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
-    .tile { background: var(--mist); border-radius: 18px; padding: 20px 22px; }
-    .tile.outline { background: none; border: 1px solid var(--border); }
-    .tile b { display: block; font-weight: 800; }
-    .tile span { display: block; color: var(--muted); font-weight: 500; font-size: 15px; line-height: 1.6; }
-    .callout { background: var(--signal-soft); border-radius: 18px; padding: 18px 22px; font-size: 15px; font-weight: 500; line-height: 1.6; }
-    .note-box { background: var(--mist); border-radius: 18px; padding: 22px 24px; }
-    .note-box b { display: block; font-weight: 800; margin-bottom: 6px; }
-    .note-box span { color: var(--muted); font-weight: 500; }
+    /* Sections */
+    .sec { padding: 44px 0; border-bottom: 1px solid var(--border); scroll-margin-top: 16px; }
+    .sec:target h2 { box-shadow: inset 0 -.45em 0 var(--signal-soft); }
+    .sec > * { margin: 0 0 16px; }
+    .sec > *:last-child { margin-bottom: 0; }
+    .sec .n { display: block; font-family: var(--mono); font-size: 13px; color: var(--cobalt); margin-bottom: 6px; }
+    .sec h2 { display: inline; font-size: 28px; font-weight: 800; line-height: 1.25; letter-spacing: -0.6px; }
+    .sec header { margin-bottom: 20px; }
+    .sec h3 { margin-top: 28px; font-size: 18px; font-weight: 800; }
+    .sec ul { padding-left: 22px; }
+    .sec li + li { margin-top: 8px; }
+    .sec li::marker { color: var(--cobalt); }
+
+    .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+    .fact { border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px; }
+    .fact b { display: block; font-weight: 800; margin-bottom: 4px; }
+    .fact span { display: block; color: var(--muted); font-weight: 500; font-size: 15px; line-height: 1.6; }
+    .fact.fill { background: var(--mist); border-color: var(--mist); }
+    .callout { background: var(--signal-soft); border-left: 4px solid var(--signal); border-radius: 0 14px 14px 0; padding: 16px 20px; font-size: 16px; font-weight: 500; line-height: 1.6; }
 
     /* Table */
-    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 18px; }
-    table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 15px; line-height: 1.6; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; }
+    table { width: 100%; min-width: 600px; border-collapse: collapse; font-size: 15px; line-height: 1.6; }
     th, td { text-align: left; vertical-align: top; padding: 16px 18px; }
-    th { background: var(--mist); font-weight: 800; padding-top: 14px; padding-bottom: 14px; }
+    th { background: var(--mist); font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
     tbody tr { border-top: 1px solid var(--border); }
-    td:first-child { font-family: var(--mono); font-size: 13px; line-height: 1.9; color: var(--cobalt-deep); }
+    td:first-child { font-family: var(--mono); font-size: 13px; line-height: 1.9; color: var(--cobalt-deep); white-space: nowrap; }
     td:last-child { font-weight: 600; }
 
     /* Contact */
-    .card.contact { background: var(--ink); color: var(--white); border: 0; gap: 18px; }
-    .card.contact .num { background: var(--signal); color: var(--ink); }
-    .card.contact p { color: var(--on-cobalt); }
-    .contact-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+    .contact { margin-top: 56px; background: var(--ink); color: var(--white); border-radius: 24px; padding: 40px; scroll-margin-top: 16px; }
+    .contact .n { display: block; font-family: var(--mono); font-size: 13px; color: var(--signal); margin-bottom: 6px; }
+    .contact h2 { margin: 0 0 12px; font-size: 28px; font-weight: 800; letter-spacing: -0.6px; }
+    .contact p { margin: 0 0 24px; color: var(--on-cobalt); }
+    .contact-row { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; }
     .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 12px 22px; border-radius: 999px; background: var(--signal); color: var(--ink); font-weight: 800; text-decoration: none; overflow-wrap: anywhere; }
     .btn:hover { background: #FFD45E; color: var(--ink); }
     .contact-row .meta { font-size: 15px; font-weight: 600; color: var(--on-cobalt); }
@@ -115,23 +128,38 @@
     .dl-tag { font-family: var(--mono); font-size: 11px; letter-spacing: 0.32em; color: var(--dl-gold); line-height: 1.4; margin-top: 4px; }
     .site-footer p { margin: 0; max-width: 520px; font-size: 14px; font-weight: 500; line-height: 1.6; color: var(--dl-silver); }
 
-    @media (max-width: 600px) {
-      .hero .wrap { padding-top: 48px; padding-bottom: 40px; }
-      .summary, .card { padding: 24px; }
-      .card-head h2 { font-size: 22px; }
+    @media (max-width: 920px) {
+      .hero .wrap { grid-template-columns: 1fr; gap: 40px; padding-top: 48px; padding-bottom: 56px; }
+      .layout { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-top: 40px; }
+      .toc { position: static; background: var(--mist); border-radius: 16px; padding: 20px; }
+      .toc a { border-left: 0; padding-left: 0; }
+    }
+    @media (max-width: 520px) {
+      .stack li.short, .stack li.dot { grid-column: 1 / -1; }
+      .sec h2, .contact h2 { font-size: 23px; }
+      .contact { padding: 28px 24px; }
+    }
+    @media print {
+      .site-header, .hero, .toc, .skip { background: none !important; color: #000 !important; }
+      .toc { display: none; }
+      .layout { display: block; padding: 0; }
+      .contact { background: none; color: #000; border: 1px solid #000; }
+      .contact p, .contact-row .meta, .hero .lede, .dates { color: #000; }
     }
   </style>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to policy</a>
+
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="#top">
-        <svg width="40" height="40" viewBox="0 0 1200 1200" aria-hidden="true"><rect width="1200" height="1200" rx="260" fill="#2440E0"/><rect x="210" y="210" width="780" height="210" rx="56" fill="#FFFFFF"/><rect x="210" y="495" width="780" height="210" rx="56" fill="#FFFFFF"/><rect x="210" y="780" width="495" height="210" rx="56" fill="#FFFFFF"/><rect x="780" y="780" width="210" height="210" rx="56" fill="#FFC531"/></svg>
+        <svg width="36" height="36" viewBox="0 0 1200 1200" aria-hidden="true"><rect width="1200" height="1200" rx="260" fill="#FFFFFF" fill-opacity=".14"/><rect x="210" y="210" width="780" height="210" rx="56" fill="#FFFFFF"/><rect x="210" y="495" width="780" height="210" rx="56" fill="#FFFFFF"/><rect x="210" y="780" width="495" height="210" rx="56" fill="#FFFFFF"/><rect x="780" y="780" width="210" height="210" rx="56" fill="#FFC531"/></svg>
         <span>TidyStack</span>
       </a>
       <div class="byline">
         <span>by</span>
-        <svg width="24" height="24" viewBox="0 0 100 100" aria-hidden="true"><rect x="20" y="14" width="10" height="72" fill="#17140F"/><rect x="20" y="76" width="62" height="10" fill="#17140F"/><path d="M25 19 H46 A24 24 0 0 1 46 67 H25" fill="none" stroke="#17140F" stroke-width="10"/><circle cx="46" cy="43" r="9" fill="#C9A24A"/></svg>
+        <svg width="22" height="22" viewBox="0 0 100 100" aria-hidden="true"><rect x="20" y="14" width="10" height="72" fill="#FFFFFF"/><rect x="20" y="76" width="62" height="10" fill="#FFFFFF"/><path d="M25 19 H46 A24 24 0 0 1 46 67 H25" fill="none" stroke="#FFFFFF" stroke-width="10"/><circle cx="46" cy="43" r="9" fill="#E6CB86"/></svg>
         <span class="dl">DL Studio</span>
       </div>
     </div>
@@ -139,186 +167,198 @@
 
   <section class="hero" id="top">
     <div class="wrap">
-      <div class="hero-text">
-        <div class="pill">Legal</div>
-        <h1>Privacy Policy</h1>
-        <p class="lede">How TidyStack, the free Shopify cleanup app from DL Studio, handles your store’s data.</p>
-        <p class="dates">Effective 2 October 2026 · Last updated 23 October 2026</p>
+      <div>
+        <div class="eyebrow">Privacy Policy</div>
+        <h1>What TidyStack reads, changes and keeps.</h1>
+        <p class="lede">TidyStack is a free Shopify app that keeps a Sale collection in sync with your active discounts and bulk edits product tags. Here is exactly how it handles your store’s data.</p>
+        <p class="dates"><span>Effective <b>2 October 2026</b></span><span>Last updated <b>10 December 2026</b></span></p>
       </div>
-      <div class="summary">
-        <div>
-          <div class="eyebrow">In short</div>
-          <p>TidyStack works with your product catalog and discounts. The only data we store is the session record that keeps the App connected to your store.</p>
-        </div>
-        <div class="highlights">
-          <div class="highlight">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2440E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7 1.4 0 2.7.4 3.8 1.1"/><line x1="16" y1="16" x2="22" y2="22"/><line x1="22" y1="16" x2="16" y2="22"/></svg>
-            <div><b>No customer data</b><span>Never requested, read or stored.</span></div>
-          </div>
-          <div class="highlight">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2440E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="9" y1="12" x2="15" y2="12"/></svg>
-            <div><b>No order data</b><span>No orders, payments or checkout.</span></div>
-          </div>
-          <div class="highlight">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2440E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c6 0 10 7 10 7a17 17 0 0 1-3.2 3.9"/><path d="M6.6 6.6C3.8 8.4 2 12 2 12s4 7 10 7a9.6 9.6 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>
-            <div><b>No storefront tracking</b><span>Runs only inside the Shopify admin.</span></div>
-          </div>
-        </div>
-      </div>
+      <ul class="stack" aria-label="Summary">
+        <li><span class="k">Reads</span><b>Products and active discounts</b><span>Fetched from Shopify when you use a tool. Never copied to our database.</span></li>
+        <li><span class="k">Changes</span><b>Product tags and smart collections</b><span>Only when you start or confirm an action. Prices are never touched.</span></li>
+        <li class="short"><span class="k">Stores</span><b>One session record</b><span>So the app stays connected. Deleted when you uninstall.</span></li>
+        <li class="dot"><span class="k">Never</span><b>Customer or order data</b><span>Not requested.</span></li>
+      </ul>
     </div>
   </section>
 
   <div class="wrap layout">
     <nav class="toc" aria-label="Contents">
       <div class="eyebrow">Contents</div>
-      <a href="#s1">1. Information we access</a>
-      <a href="#s2">2. Information we store</a>
-      <a href="#s3">3. What we don’t collect</a>
-      <a href="#s4">4. How we use information</a>
-      <a href="#s5">5. Sharing, Sidekick &amp; providers</a>
-      <a href="#s6">6. Retention &amp; deletion</a>
-      <a href="#s7">7. Data security</a>
-      <a href="#s8">8. Your rights</a>
-      <a href="#s9">9. International transfers</a>
-      <a href="#s10">10. Children’s privacy</a>
-      <a href="#s11">11. Changes</a>
-      <a href="#s12">12. Contact us</a>
+      <a href="#s1"><span>01</span>Information we access</a>
+      <a href="#s2"><span>02</span>Changes the App makes</a>
+      <a href="#s3"><span>03</span>Information we store</a>
+      <a href="#s4"><span>04</span>What we don’t collect</a>
+      <a href="#s5"><span>05</span>How we use information</a>
+      <a href="#s6"><span>06</span>Shopify Sidekick</a>
+      <a href="#s7"><span>07</span>Sharing &amp; providers</a>
+      <a href="#s8"><span>08</span>Retention &amp; deletion</a>
+      <a href="#s9"><span>09</span>Data security</a>
+      <a href="#s10"><span>10</span>Your rights</a>
+      <a href="#s11"><span>11</span>International transfers</a>
+      <a href="#s12"><span>12</span>Children’s privacy</a>
+      <a href="#s13"><span>13</span>Changes to this policy</a>
+      <a href="#s14"><span>14</span>Contact us</a>
     </nav>
 
-    <main class="content">
-      <section class="card">
-        <p><strong>TidyStack</strong> (the “App”) is a free Shopify app provided by <strong>DL Studio</strong> (“we”, “us”, “our”). The App gives merchants bulk tools for store cleanup: fixing product titles, adding or removing product tags, and keeping a Sale collection in sync with active discounts. Merchants can use these tools directly in the App or by asking Shopify Sidekick, Shopify’s AI assistant in the admin.</p>
-        <p>This Privacy Policy explains what information the App accesses, collects, and stores when a merchant installs and uses it with their Shopify store, how that information is used, and the choices merchants have.</p>
-      </section>
+    <main class="content" id="main">
+      <div class="intro">
+        <p><strong>TidyStack</strong> (the “App”) is a free Shopify app provided by <strong>DL Studio</strong> (“we”, “us”, “our”). It has two tools: <strong>Sale Collection</strong>, which tags the products your discounts cover and keeps a “Sale” smart collection filled from that tag, and <strong>Product Tags</strong>, which adds or removes a tag on many products at once. Merchants can use both tools in the App or ask Shopify Sidekick, Shopify’s AI assistant in the admin.</p>
+        <p>This Privacy Policy explains what information the App accesses and stores when a merchant installs and uses it, how that information is used, and the choices merchants have.</p>
+      </div>
 
-      <section class="card" id="s1">
-        <div class="card-head"><div class="num">1</div><h2>Information We Access Through Shopify</h2></div>
-        <p>When you install the App, you grant it the permissions listed below. The App requests only the permissions its tools need.</p>
+      <section class="sec" id="s1">
+        <header><span class="n">01</span><h2>Information We Access Through Shopify</h2></header>
+        <p>When you install the App, you grant it the permissions below. The App requests only the permissions its tools need.</p>
         <div class="table-wrap">
           <table>
             <thead>
-              <tr><th>Permission</th><th>What the App reads or changes</th><th>Used for</th></tr>
+              <tr><th>Permission</th><th>What the App reads</th><th>Used by</th></tr>
             </thead>
             <tbody>
               <tr>
                 <td>read_products<br />write_products</td>
-                <td>Product IDs, titles, tags, status, and featured image; collection IDs, titles, and handles. The App updates product titles and tags and creates smart collections.</td>
-                <td>Title Cleanup, Product Tags, Sale Collection</td>
+                <td>Product IDs, titles, tags, status and featured image; collection IDs, titles and handles.</td>
+                <td>Sale Collection, Product Tags</td>
               </tr>
               <tr>
                 <td>read_discounts</td>
-                <td>Active code and automatic discounts, limited to the products, variants, and collections each discount applies to.</td>
+                <td>Your active discounts: title, type, which kind of buyers or markets they apply to, whether they have a minimum purchase, and the products, variants and collections they cover. Discount codes are only used if you tick “Include discount codes”.</td>
+                <td>Sale Collection</td>
+              </tr>
+              <tr>
+                <td>read_rollouts</td>
+                <td>Whether an active rollout turns a discount off for some shoppers, so that discount can be skipped.</td>
                 <td>Sale Collection</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p>This store data is read from Shopify on demand, shown to you inside the Shopify admin, and changed only when you start an action such as applying title changes or syncing the Sale collection, or confirm that action in Sidekick. <strong>We do not copy it to our own database.</strong></p>
+        <p>This store data is read from Shopify when you use a tool and shown to you inside the Shopify admin. <strong>We do not copy it to our own database.</strong></p>
       </section>
 
-      <section class="card" id="s2">
-        <div class="card-head"><div class="num">2</div><h2>Information We Store</h2></div>
-        <p>We store one type of record for each store that installs the App:</p>
-        <div class="note-box">
-          <b>App session data</b>
-          <span>Your shop domain (<code>your-store.myshopify.com</code>), the API access and refresh tokens issued by Shopify and their expiry dates, the permissions granted to the App, and session state information. Where Shopify includes them in a session, this record may also hold basic details of the Shopify staff account using the App (name, email address, language, and account role).</span>
-        </div>
-        <p>We also receive the following:</p>
+      <section class="sec" id="s2">
+        <header><span class="n">02</span><h2>Changes the App Makes to Your Store</h2></header>
+        <p>The App writes to your store only when you start an action in the App, or open it from Sidekick and confirm it there:</p>
         <ul>
-          <li><strong>Technical logs:</strong> our servers and hosting provider automatically generate logs when the App is used. These can include the shop domain, the time and type of a request or Shopify webhook, error messages, IP address, and browser type.</li>
-          <li><strong>Support communications:</strong> if you contact us, we receive your email address and whatever you choose to include in your message.</li>
+          <li><strong>Sale Collection sync</strong> adds a <code>sale</code> tag to products your eligible discounts cover, removes it from products whose discount has ended, and creates a “Sale” smart collection built from that tag if one does not exist.</li>
+          <li><strong>Product Tags</strong> adds or removes the tag you choose on the products you select, and can create a smart collection for that tag.</li>
+        </ul>
+        <div class="callout">The App never changes prices, compare-at prices, discounts, inventory or product content other than tags.</div>
+      </section>
+
+      <section class="sec" id="s3">
+        <header><span class="n">03</span><h2>Information We Store</h2></header>
+        <div class="facts">
+          <div class="fact fill"><b>App session data</b><span>Your shop domain (<code>your-store.myshopify.com</code>), the access and refresh tokens Shopify issues to the App and their expiry dates, the permissions granted, and session state. Where Shopify includes them, this record may also hold basic details of the staff account using the App: name, email address, language and account role.</span></div>
+          <div class="fact"><b>Browser storage</b><span>The App keeps one counter in your browser’s local storage: how many actions finished successfully. It is used only to decide when Shopify may show you a request to review the App. It is not sent to us.</span></div>
+        </div>
+        <p>We also receive:</p>
+        <ul>
+          <li><strong>Technical logs:</strong> our servers and hosting provider automatically log App requests. Logs can include the shop domain, the time and type of a request or Shopify webhook, error messages, IP address and browser type.</li>
+          <li><strong>Support messages:</strong> if you contact us, we receive your email address and whatever you include in your message.</li>
         </ul>
         <p>The App is free. We do not collect payment or billing information.</p>
       </section>
 
-      <section class="card" id="s3">
-        <div class="card-head"><div class="num">3</div><h2>Information We Do Not Collect</h2></div>
-        <div class="tiles">
-          <div class="tile"><b>No customer data</b><span>The App does not request access to, read, or store your customers’ names, email addresses, phone numbers, or addresses.</span></div>
-          <div class="tile"><b>No order data</b><span>The App does not access orders, payments, or checkout information.</span></div>
-          <div class="tile"><b>No storefront tracking</b><span>The App runs only inside the Shopify admin. It adds no scripts, cookies, pixels, or other tracking technologies to your online store, and it collects nothing from the people who visit or buy from your store.</span></div>
-          <div class="tile"><b>No advertising or analytics trackers</b><span>The App does not include third-party advertising or behavioral analytics tools.</span></div>
+      <section class="sec" id="s4">
+        <header><span class="n">04</span><h2>Information We Do Not Collect</h2></header>
+        <div class="facts">
+          <div class="fact"><b>No customer data</b><span>The App does not request access to, read or store your customers’ names, email addresses, phone numbers or addresses. It sees whether a discount is limited to certain buyers, never who they are.</span></div>
+          <div class="fact"><b>No order data</b><span>The App does not access orders, payments or checkout.</span></div>
+          <div class="fact"><b>No storefront tracking</b><span>The App runs only inside the Shopify admin. It adds no scripts, cookies or pixels to your online store and collects nothing from your shoppers.</span></div>
+          <div class="fact"><b>No ad or analytics trackers</b><span>The App includes no third-party advertising or behavioral analytics tools.</span></div>
         </div>
       </section>
 
-      <section class="card" id="s4">
-        <div class="card-head"><div class="num">4</div><h2>How We Use Information</h2></div>
-        <p>We use the information described above only to:</p>
+      <section class="sec" id="s5">
+        <header><span class="n">05</span><h2>How We Use Information</h2></header>
+        <p>We use the information above only to:</p>
         <ul>
-          <li>Provide the App’s features: title cleanup, bulk tagging, smart collection creation, and sale collection sync, including when you use them through Shopify Sidekick</li>
+          <li>Provide the App’s features, including when you use them through Shopify Sidekick</li>
           <li>Authenticate the App with your store and keep it connected</li>
-          <li>Maintain the App’s security, reliability, and performance, and diagnose errors</li>
+          <li>Keep the App secure, reliable and fast, and diagnose errors</li>
           <li>Respond to support requests</li>
           <li>Comply with legal obligations and Shopify’s requirements for app developers</li>
         </ul>
-        <p>We do not sell or rent personal data, we do not share it for advertising, and we do not use it for profiling, automated decision-making, or any purpose unrelated to providing the App.</p>
+        <p>We do not sell or rent personal data, share it for advertising, or use it for profiling, automated decision-making or any purpose unrelated to the App.</p>
       </section>
 
-      <section class="card" id="s5">
-        <div class="card-head"><div class="num">5</div><h2>Sharing, Sidekick, and Service Providers</h2></div>
-        <p>We share information only with the service providers needed to run the App, and only to the extent they need it:</p>
-        <div class="tiles">
-          <div class="tile outline"><b>Shopify</b><span>The App operates inside the Shopify admin and exchanges data with Shopify’s APIs, including Shopify Sidekick (see below).</span></div>
-          <div class="tile outline"><b>Vercel</b><span>Application hosting and server logs.</span></div>
-          <div class="tile outline"><b>A managed PostgreSQL database provider</b><span>Storage of the App session data described in Section 2.</span></div>
+      <section class="sec" id="s6">
+        <header><span class="n">06</span><h2>Shopify Sidekick</h2></header>
+        <p>When you ask Sidekick about your Sale collection or about tagging products, Sidekick can call two read-only App tools. Each returns only what the question needs:</p>
+        <ul>
+          <li><strong>Sale collection status:</strong> counts of active discounts scanned and used, the titles of skipped discounts and the reason each was skipped (up to 20), product counts, and the Sale collection’s ID and title.</li>
+          <li><strong>Find products for tagging:</strong> the number of matching products, and the ID, title, status and tags of up to 20 of them.</li>
+        </ul>
+        <p>Sidekick is provided and operated by Shopify, and this information is handled under Shopify’s own terms and privacy policy. The App sends no customer or order data to Sidekick.</p>
+        <p>Sidekick cannot change your store through the App on its own. It opens the matching TidyStack page with a preview, and the App makes a change only after you confirm it.</p>
+      </section>
+
+      <section class="sec" id="s7">
+        <header><span class="n">07</span><h2>Sharing and Service Providers</h2></header>
+        <p>We share information only with the providers needed to run the App, and only as far as they need it:</p>
+        <div class="facts">
+          <div class="fact"><b>Shopify</b><span>The App runs inside the Shopify admin and exchanges data with Shopify’s APIs, including Sidekick.</span></div>
+          <div class="fact"><b>Vercel</b><span>Application hosting and server logs.</span></div>
+          <div class="fact"><b>Managed PostgreSQL provider</b><span>Storage of the session data described in Section 3.</span></div>
         </div>
-        <h3>Shopify Sidekick</h3>
-        <p>When you ask Sidekick for help with a TidyStack task, Sidekick asks the App for a read-only summary of your catalog. The App returns only what that task needs: product IDs, titles, suggested clean titles, tags, and status for matching products (up to 20 examples), product counts, and counts from your active discounts. Sidekick is provided and operated by Shopify, and this information is handled under Shopify’s own terms and privacy policy. The App does not send customer or order data to Sidekick.</p>
-        <p>Sidekick cannot change your store through the App on its own. It opens the relevant TidyStack page with a preview, and the App applies a change only after you confirm it.</p>
         <p>Vercel and our database provider process data on our behalf. We may also disclose information if required by law or to protect our legal rights.</p>
       </section>
 
-      <section class="card" id="s6">
-        <div class="card-head"><div class="num">6</div><h2>Data Retention and Deletion</h2></div>
+      <section class="sec" id="s8">
+        <header><span class="n">08</span><h2>Data Retention and Deletion</h2></header>
         <ul>
-          <li><strong>App session data</strong> is kept for as long as the App is installed on your store.</li>
-          <li><strong>When you uninstall the App</strong>, Shopify notifies us and we delete your store’s session data immediately. Shopify sends a further shop redaction request 48 hours after uninstallation, at which point we delete any data still associated with your store.</li>
-          <li><strong>Technical logs</strong> are kept for a limited period by our hosting provider and are then deleted automatically.</li>
-          <li><strong>Support emails</strong> are kept for as long as needed to resolve your request and maintain a record of it.</li>
+          <li><strong>Session data</strong> is kept while the App is installed on your store.</li>
+          <li><strong>When you uninstall</strong>, Shopify notifies us and we delete your store’s session data right away. Shopify sends a shop redaction request 48 hours later, and we delete anything still linked to your store.</li>
+          <li><strong>Technical logs</strong> are kept for a limited period by our hosting provider and then deleted automatically.</li>
+          <li><strong>Support emails</strong> are kept as long as needed to resolve your request and keep a record of it.</li>
+          <li><strong>Browser storage</strong> stays in your browser until you clear it.</li>
         </ul>
-        <div class="callout">Uninstalling the App does not undo changes it made to your store at your request. Updated titles, added or removed tags, and created collections remain as they are in Shopify.</div>
+        <div class="callout">Uninstalling does not undo changes you made with the App. Tags and smart collections stay in Shopify as they are. To remove them, delete the <code>sale</code> tag or the collection in your Shopify admin.</div>
       </section>
 
-      <section class="card" id="s7">
-        <div class="card-head"><div class="num">7</div><h2>Data Security</h2></div>
+      <section class="sec" id="s9">
+        <header><span class="n">09</span><h2>Data Security</h2></header>
         <ul>
-          <li>All data exchanged between your browser, the App, and Shopify is encrypted in transit using TLS (HTTPS).</li>
-          <li>Requests to the App are authenticated by Shopify, and webhooks are verified using Shopify’s HMAC signature before they are processed.</li>
+          <li>Data exchanged between your browser, the App and Shopify is encrypted in transit with TLS (HTTPS).</li>
+          <li>Requests to the App are authenticated by Shopify, and every webhook is checked against Shopify’s HMAC signature before it is processed.</li>
           <li>Access to stored data and production systems is limited to authorized personnel.</li>
         </ul>
         <p>No method of transmission or storage is completely secure, but we work to protect the limited data we hold.</p>
       </section>
 
-      <section class="card" id="s8">
-        <div class="card-head"><div class="num">8</div><h2>Your Rights and Choices</h2></div>
-        <p>Depending on where you are located, privacy laws such as the GDPR, the UK GDPR, or the CPRA may give you the right to access, correct, delete, or receive a copy of your personal data, and to object to or restrict its processing. We extend these rights to all merchants regardless of location.</p>
+      <section class="sec" id="s10">
+        <header><span class="n">10</span><h2>Your Rights and Choices</h2></header>
+        <p>Depending on where you are, laws such as the GDPR, the UK GDPR or the CCPA/CPRA may give you the right to access, correct, delete or receive a copy of your personal data, and to object to or restrict its processing. We extend these rights to all merchants, wherever they are.</p>
         <ul>
-          <li>To exercise any of these rights, email us using the details in Section 12. We respond within 30 days.</li>
+          <li>To use any of these rights, email us at the address in Section 14. We reply within 30 days.</li>
           <li>You can remove the App’s access to your store at any time by uninstalling it from your Shopify admin.</li>
-          <li>If you are in the European Economic Area or the United Kingdom, you also have the right to lodge a complaint with your local data protection authority.</li>
+          <li>If you are in the European Economic Area or the United Kingdom, you can also complain to your local data protection authority.</li>
         </ul>
         <h3>Requests from your customers</h3>
-        <p>The App supports Shopify’s mandatory privacy webhooks (<code>customers/data_request</code>, <code>customers/redact</code>, and <code>shop/redact</code>). Because the App does not collect or store any data about your customers, there is no customer data for us to provide or erase. If one of your customers contacts us directly, we will refer them to you as the merchant responsible for their data.</p>
+        <p>The App supports Shopify’s mandatory privacy webhooks (<code>customers/data_request</code>, <code>customers/redact</code> and <code>shop/redact</code>). Because the App stores no data about your customers, there is nothing to provide or erase for them. If one of your customers contacts us directly, we will refer them to you as the merchant responsible for their data.</p>
       </section>
 
-      <section class="card" id="s9">
-        <div class="card-head"><div class="num">9</div><h2>International Data Transfers</h2></div>
-        <p>The App can be installed by merchants worldwide. We and our service providers may process the data described in this policy in countries other than the one where you are located, including countries outside the European Economic Area and the United Kingdom. Where we transfer personal data internationally, we rely on our service providers’ data protection terms and appropriate safeguards as required by applicable law.</p>
+      <section class="sec" id="s11">
+        <header><span class="n">11</span><h2>International Data Transfers</h2></header>
+        <p>Merchants worldwide can install the App. We and our providers may process the data in this policy in countries other than yours, including outside the European Economic Area and the United Kingdom. When we transfer personal data internationally, we rely on our providers’ data protection terms and the safeguards applicable law requires.</p>
       </section>
 
-      <section class="card" id="s10">
-        <div class="card-head"><div class="num">10</div><h2>Children’s Privacy</h2></div>
-        <p>The App is a business tool for Shopify merchants. It is not intended for children, and we do not knowingly collect personal data from anyone under the age of 16.</p>
+      <section class="sec" id="s12">
+        <header><span class="n">12</span><h2>Children’s Privacy</h2></header>
+        <p>The App is a business tool for Shopify merchants. It is not meant for children, and we do not knowingly collect personal data from anyone under 16.</p>
       </section>
 
-      <section class="card" id="s11">
-        <div class="card-head"><div class="num">11</div><h2>Changes to This Policy</h2></div>
-        <p>We may update this Privacy Policy when the App’s features or our data practices change, or to meet legal or Shopify requirements. The “Last updated” date at the top of this page shows the latest version. We encourage you to review this page from time to time.</p>
+      <section class="sec" id="s13">
+        <header><span class="n">13</span><h2>Changes to This Policy</h2></header>
+        <p>We may update this policy when the App’s features or our data practices change, or to meet legal or Shopify requirements. The “Last updated” date at the top shows the current version. If a change affects what data the App accesses, we will also update the App’s permissions, which Shopify asks you to approve.</p>
       </section>
 
-      <section class="card contact" id="s12">
-        <div class="card-head"><div class="num">12</div><h2>Contact Us</h2></div>
-        <p>If you have questions about this Privacy Policy or how the App handles data, contact us:</p>
+      <section class="contact" id="s14">
+        <span class="n">14</span>
+        <h2>Contact Us</h2>
+        <p>Questions about this policy or how the App handles data? Email us:</p>
         <div class="contact-row">
           <a class="btn" href="mailto:tidystack.dlstudio@gmail.com">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#101A5C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>

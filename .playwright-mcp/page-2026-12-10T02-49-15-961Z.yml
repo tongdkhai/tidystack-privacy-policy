@@ -1,0 +1,309 @@
+- generic [active] [ref=f2e1]:
+  - link "Skip to policy" [ref=f2e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f2e3]:
+    - generic [ref=f2e4]:
+      - link "TidyStack" [ref=f2e5] [cursor=pointer]:
+        - /url: "#top"
+      - generic [ref=f2e13]:
+        - generic [ref=f2e14]: by
+        - generic [ref=f2e20]: DL Studio
+  - generic [ref=f2e22]:
+    - generic [ref=f2e23]:
+      - generic [ref=f2e24]: Privacy Policy
+      - heading "What TidyStack reads, changes and keeps." [level=1] [ref=f2e25]
+      - paragraph [ref=f2e26]: TidyStack is a free Shopify app that keeps a Sale collection in sync with your active discounts and bulk edits product tags. Here is exactly how it handles your store’s data.
+      - paragraph [ref=f2e27]:
+        - generic [ref=f2e28]: Effective 2 October 2026
+        - generic [ref=f2e29]: Last updated 10 December 2026
+    - list "Summary" [ref=f2e30]:
+      - listitem [ref=f2e31]:
+        - generic [ref=f2e32]: Reads
+        - generic [ref=f2e33]: Products and active discounts
+        - generic [ref=f2e34]: Fetched from Shopify when you use a tool. Never copied to our database.
+      - listitem [ref=f2e35]:
+        - generic [ref=f2e36]: Changes
+        - generic [ref=f2e37]: Product tags and smart collections
+        - generic [ref=f2e38]: Only when you start or confirm an action. Prices are never touched.
+      - listitem [ref=f2e39]:
+        - generic [ref=f2e40]: Stores
+        - generic [ref=f2e41]: One session record
+        - generic [ref=f2e42]: So the app stays connected. Deleted when you uninstall.
+      - listitem [ref=f2e43]:
+        - generic [ref=f2e44]: Never
+        - generic [ref=f2e45]: Customer or order data
+        - generic [ref=f2e46]: Not requested.
+  - generic [ref=f2e47]:
+    - navigation "Contents" [ref=f2e48]:
+      - link "01 Information we access" [ref=f2e50] [cursor=pointer]:
+        - /url: "#s1"
+        - generic [ref=f2e51]: "01"
+        - text: Information we access
+      - link "02 Changes the App makes" [ref=f2e52] [cursor=pointer]:
+        - /url: "#s2"
+        - generic [ref=f2e53]: "02"
+        - text: Changes the App makes
+      - link "03 Information we store" [ref=f2e54] [cursor=pointer]:
+        - /url: "#s3"
+        - generic [ref=f2e55]: "03"
+        - text: Information we store
+      - link "04 What we don’t collect" [ref=f2e56] [cursor=pointer]:
+        - /url: "#s4"
+        - generic [ref=f2e57]: "04"
+        - text: What we don’t collect
+      - link "05 How we use information" [ref=f2e58] [cursor=pointer]:
+        - /url: "#s5"
+        - generic [ref=f2e59]: "05"
+        - text: How we use information
+      - link "06 Shopify Sidekick" [ref=f2e60] [cursor=pointer]:
+        - /url: "#s6"
+        - generic [ref=f2e61]: "06"
+        - text: Shopify Sidekick
+      - link "07 Sharing & providers" [ref=f2e62] [cursor=pointer]:
+        - /url: "#s7"
+        - generic [ref=f2e63]: "07"
+        - text: Sharing & providers
+      - link "08 Retention & deletion" [ref=f2e64] [cursor=pointer]:
+        - /url: "#s8"
+        - generic [ref=f2e65]: "08"
+        - text: Retention & deletion
+      - link "09 Data security" [ref=f2e66] [cursor=pointer]:
+        - /url: "#s9"
+        - generic [ref=f2e67]: "09"
+        - text: Data security
+      - link "10 Your rights" [ref=f2e68] [cursor=pointer]:
+        - /url: "#s10"
+        - generic [ref=f2e69]: "10"
+        - text: Your rights
+      - link "11 International transfers" [ref=f2e70] [cursor=pointer]:
+        - /url: "#s11"
+        - generic [ref=f2e71]: "11"
+        - text: International transfers
+      - link "12 Children’s privacy" [ref=f2e72] [cursor=pointer]:
+        - /url: "#s12"
+        - generic [ref=f2e73]: "12"
+        - text: Children’s privacy
+      - link "13 Changes to this policy" [ref=f2e74] [cursor=pointer]:
+        - /url: "#s13"
+        - generic [ref=f2e75]: "13"
+        - text: Changes to this policy
+      - link "14 Contact us" [ref=f2e76] [cursor=pointer]:
+        - /url: "#s14"
+        - generic [ref=f2e77]: "14"
+        - text: Contact us
+    - main [ref=f2e78]:
+      - generic [ref=f2e79]:
+        - paragraph [ref=f2e80]:
+          - strong [ref=f2e81]: TidyStack
+          - text: (the “App”) is a free Shopify app provided by
+          - strong [ref=f2e82]: DL Studio
+          - text: "(“we”, “us”, “our”). It has two tools:"
+          - strong [ref=f2e83]: Sale Collection
+          - text: ", which tags the products your discounts cover and keeps a “Sale” smart collection filled from that tag, and"
+          - strong [ref=f2e84]: Product Tags
+          - text: ", which adds or removes a tag on many products at once. Merchants can use both tools in the App or ask Shopify Sidekick, Shopify’s AI assistant in the admin."
+        - paragraph [ref=f2e85]: This Privacy Policy explains what information the App accesses and stores when a merchant installs and uses it, how that information is used, and the choices merchants have.
+      - generic [ref=f2e86]:
+        - generic [ref=f2e87]:
+          - generic [ref=f2e88]: "01"
+          - heading "Information We Access Through Shopify" [level=2] [ref=f2e89]
+        - paragraph [ref=f2e90]: When you install the App, you grant it the permissions below. The App requests only the permissions its tools need.
+        - table [ref=f2e92]:
+          - rowgroup [ref=f2e93]:
+            - row [ref=f2e94]:
+              - columnheader "Permission" [ref=f2e95]
+              - columnheader "What the App reads" [ref=f2e96]
+              - columnheader "Used by" [ref=f2e97]
+          - rowgroup [ref=f2e98]:
+            - row [ref=f2e99]:
+              - cell "read_products write_products" [ref=f2e100]: read_productswrite_products
+              - cell "Product IDs, titles, tags, status and featured image; collection IDs, titles and handles." [ref=f2e101]
+              - cell "Sale Collection, Product Tags" [ref=f2e102]
+            - row [ref=f2e103]:
+              - cell "read_discounts" [ref=f2e104]
+              - 'cell "Your active discounts: title, type, which kind of buyers or markets they apply to, whether they have a minimum purchase, and the products, variants and collections they cover. Discount codes are only used if you tick “Include discount codes”." [ref=f2e105]'
+              - cell "Sale Collection" [ref=f2e106]
+            - row [ref=f2e107]:
+              - cell "read_rollouts" [ref=f2e108]
+              - cell "Whether an active rollout turns a discount off for some shoppers, so that discount can be skipped." [ref=f2e109]
+              - cell "Sale Collection" [ref=f2e110]
+        - paragraph [ref=f2e111]:
+          - text: This store data is read from Shopify when you use a tool and shown to you inside the Shopify admin.
+          - strong [ref=f2e112]: We do not copy it to our own database.
+      - generic [ref=f2e113]:
+        - generic [ref=f2e114]:
+          - generic [ref=f2e115]: "02"
+          - heading "Changes the App Makes to Your Store" [level=2] [ref=f2e116]
+        - paragraph [ref=f2e117]: "The App writes to your store only when you start an action in the App, or open it from Sidekick and confirm it there:"
+        - list [ref=f2e118]:
+          - listitem [ref=f2e119]:
+            - strong [ref=f2e120]: Sale Collection sync
+            - text: adds a
+            - code [ref=f2e121]: sale
+            - text: tag to products your eligible discounts cover, removes it from products whose discount has ended, and creates a “Sale” smart collection built from that tag if one does not exist.
+          - listitem [ref=f2e122]:
+            - strong [ref=f2e123]: Product Tags
+            - text: adds or removes the tag you choose on the products you select, and can create a smart collection for that tag.
+        - generic [ref=f2e124]: The App never changes prices, compare-at prices, discounts, inventory or product content other than tags.
+      - generic [ref=f2e125]:
+        - generic [ref=f2e126]:
+          - generic [ref=f2e127]: "03"
+          - heading "Information We Store" [level=2] [ref=f2e128]
+        - generic [ref=f2e129]:
+          - generic [ref=f2e130]:
+            - generic [ref=f2e131]: App session data
+            - generic [ref=f2e132]:
+              - text: Your shop domain (
+              - code [ref=f2e133]: your-store.myshopify.com
+              - text: "), the access and refresh tokens Shopify issues to the App and their expiry dates, the permissions granted, and session state. Where Shopify includes them, this record may also hold basic details of the staff account using the App: name, email address, language and account role."
+          - generic [ref=f2e134]:
+            - generic [ref=f2e135]: Browser storage
+            - generic [ref=f2e136]: "The App keeps one counter in your browser’s local storage: how many actions finished successfully. It is used only to decide when Shopify may show you a request to review the App. It is not sent to us."
+        - paragraph [ref=f2e137]: "We also receive:"
+        - list [ref=f2e138]:
+          - listitem [ref=f2e139]:
+            - strong [ref=f2e140]: "Technical logs:"
+            - text: our servers and hosting provider automatically log App requests. Logs can include the shop domain, the time and type of a request or Shopify webhook, error messages, IP address and browser type.
+          - listitem [ref=f2e141]:
+            - strong [ref=f2e142]: "Support messages:"
+            - text: if you contact us, we receive your email address and whatever you include in your message.
+        - paragraph [ref=f2e143]: The App is free. We do not collect payment or billing information.
+      - generic [ref=f2e144]:
+        - generic [ref=f2e145]:
+          - generic [ref=f2e146]: "04"
+          - heading "Information We Do Not Collect" [level=2] [ref=f2e147]
+        - generic [ref=f2e148]:
+          - generic [ref=f2e149]:
+            - generic [ref=f2e150]: No customer data
+            - generic [ref=f2e151]: The App does not request access to, read or store your customers’ names, email addresses, phone numbers or addresses. It sees whether a discount is limited to certain buyers, never who they are.
+          - generic [ref=f2e152]:
+            - generic [ref=f2e153]: No order data
+            - generic [ref=f2e154]: The App does not access orders, payments or checkout.
+          - generic [ref=f2e155]:
+            - generic [ref=f2e156]: No storefront tracking
+            - generic [ref=f2e157]: The App runs only inside the Shopify admin. It adds no scripts, cookies or pixels to your online store and collects nothing from your shoppers.
+          - generic [ref=f2e158]:
+            - generic [ref=f2e159]: No ad or analytics trackers
+            - generic [ref=f2e160]: The App includes no third-party advertising or behavioral analytics tools.
+      - generic [ref=f2e161]:
+        - generic [ref=f2e162]:
+          - generic [ref=f2e163]: "05"
+          - heading "How We Use Information" [level=2] [ref=f2e164]
+        - paragraph [ref=f2e165]: "We use the information above only to:"
+        - list [ref=f2e166]:
+          - listitem [ref=f2e167]: Provide the App’s features, including when you use them through Shopify Sidekick
+          - listitem [ref=f2e168]: Authenticate the App with your store and keep it connected
+          - listitem [ref=f2e169]: Keep the App secure, reliable and fast, and diagnose errors
+          - listitem [ref=f2e170]: Respond to support requests
+          - listitem [ref=f2e171]: Comply with legal obligations and Shopify’s requirements for app developers
+        - paragraph [ref=f2e172]: We do not sell or rent personal data, share it for advertising, or use it for profiling, automated decision-making or any purpose unrelated to the App.
+      - generic [ref=f2e173]:
+        - generic [ref=f2e174]:
+          - generic [ref=f2e175]: "06"
+          - heading "Shopify Sidekick" [level=2] [ref=f2e176]
+        - paragraph [ref=f2e177]: "When you ask Sidekick about your Sale collection or about tagging products, Sidekick can call two read-only App tools. Each returns only what the question needs:"
+        - list [ref=f2e178]:
+          - listitem [ref=f2e179]:
+            - strong [ref=f2e180]: "Sale collection status:"
+            - text: counts of active discounts scanned and used, the titles of skipped discounts and the reason each was skipped (up to 20), product counts, and the Sale collection’s ID and title.
+          - listitem [ref=f2e181]:
+            - strong [ref=f2e182]: "Find products for tagging:"
+            - text: the number of matching products, and the ID, title, status and tags of up to 20 of them.
+        - paragraph [ref=f2e183]: Sidekick is provided and operated by Shopify, and this information is handled under Shopify’s own terms and privacy policy. The App sends no customer or order data to Sidekick.
+        - paragraph [ref=f2e184]: Sidekick cannot change your store through the App on its own. It opens the matching TidyStack page with a preview, and the App makes a change only after you confirm it.
+      - generic [ref=f2e185]:
+        - generic [ref=f2e186]:
+          - generic [ref=f2e187]: "07"
+          - heading "Sharing and Service Providers" [level=2] [ref=f2e188]
+        - paragraph [ref=f2e189]: "We share information only with the providers needed to run the App, and only as far as they need it:"
+        - generic [ref=f2e190]:
+          - generic [ref=f2e191]:
+            - generic [ref=f2e192]: Shopify
+            - generic [ref=f2e193]: The App runs inside the Shopify admin and exchanges data with Shopify’s APIs, including Sidekick.
+          - generic [ref=f2e194]:
+            - generic [ref=f2e195]: Vercel
+            - generic [ref=f2e196]: Application hosting and server logs.
+          - generic [ref=f2e197]:
+            - generic [ref=f2e198]: Managed PostgreSQL provider
+            - generic [ref=f2e199]: Storage of the session data described in Section 3.
+        - paragraph [ref=f2e200]: Vercel and our database provider process data on our behalf. We may also disclose information if required by law or to protect our legal rights.
+      - generic [ref=f2e201]:
+        - generic [ref=f2e202]:
+          - generic [ref=f2e203]: "08"
+          - heading "Data Retention and Deletion" [level=2] [ref=f2e204]
+        - list [ref=f2e205]:
+          - listitem [ref=f2e206]:
+            - strong [ref=f2e207]: Session data
+            - text: is kept while the App is installed on your store.
+          - listitem [ref=f2e208]:
+            - strong [ref=f2e209]: When you uninstall
+            - text: ", Shopify notifies us and we delete your store’s session data right away. Shopify sends a shop redaction request 48 hours later, and we delete anything still linked to your store."
+          - listitem [ref=f2e210]:
+            - strong [ref=f2e211]: Technical logs
+            - text: are kept for a limited period by our hosting provider and then deleted automatically.
+          - listitem [ref=f2e212]:
+            - strong [ref=f2e213]: Support emails
+            - text: are kept as long as needed to resolve your request and keep a record of it.
+          - listitem [ref=f2e214]:
+            - strong [ref=f2e215]: Browser storage
+            - text: stays in your browser until you clear it.
+        - generic [ref=f2e216]:
+          - text: Uninstalling does not undo changes you made with the App. Tags and smart collections stay in Shopify as they are. To remove them, delete the
+          - code [ref=f2e217]: sale
+          - text: tag or the collection in your Shopify admin.
+      - generic [ref=f2e218]:
+        - generic [ref=f2e219]:
+          - generic [ref=f2e220]: "09"
+          - heading "Data Security" [level=2] [ref=f2e221]
+        - list [ref=f2e222]:
+          - listitem [ref=f2e223]: Data exchanged between your browser, the App and Shopify is encrypted in transit with TLS (HTTPS).
+          - listitem [ref=f2e224]: Requests to the App are authenticated by Shopify, and every webhook is checked against Shopify’s HMAC signature before it is processed.
+          - listitem [ref=f2e225]: Access to stored data and production systems is limited to authorized personnel.
+        - paragraph [ref=f2e226]: No method of transmission or storage is completely secure, but we work to protect the limited data we hold.
+      - generic [ref=f2e227]:
+        - generic [ref=f2e228]:
+          - generic [ref=f2e229]: "10"
+          - heading "Your Rights and Choices" [level=2] [ref=f2e230]
+        - paragraph [ref=f2e231]: Depending on where you are, laws such as the GDPR, the UK GDPR or the CCPA/CPRA may give you the right to access, correct, delete or receive a copy of your personal data, and to object to or restrict its processing. We extend these rights to all merchants, wherever they are.
+        - list [ref=f2e232]:
+          - listitem [ref=f2e233]: To use any of these rights, email us at the address in Section 14. We reply within 30 days.
+          - listitem [ref=f2e234]: You can remove the App’s access to your store at any time by uninstalling it from your Shopify admin.
+          - listitem [ref=f2e235]: If you are in the European Economic Area or the United Kingdom, you can also complain to your local data protection authority.
+        - heading "Requests from your customers" [level=3] [ref=f2e236]
+        - paragraph [ref=f2e237]:
+          - text: The App supports Shopify’s mandatory privacy webhooks (
+          - code [ref=f2e238]: customers/data_request
+          - text: ","
+          - code [ref=f2e239]: customers/redact
+          - text: and
+          - code [ref=f2e240]: shop/redact
+          - text: ). Because the App stores no data about your customers, there is nothing to provide or erase for them. If one of your customers contacts us directly, we will refer them to you as the merchant responsible for their data.
+      - generic [ref=f2e241]:
+        - generic [ref=f2e242]:
+          - generic [ref=f2e243]: "11"
+          - heading "International Data Transfers" [level=2] [ref=f2e244]
+        - paragraph [ref=f2e245]: Merchants worldwide can install the App. We and our providers may process the data in this policy in countries other than yours, including outside the European Economic Area and the United Kingdom. When we transfer personal data internationally, we rely on our providers’ data protection terms and the safeguards applicable law requires.
+      - generic [ref=f2e246]:
+        - generic [ref=f2e247]:
+          - generic [ref=f2e248]: "12"
+          - heading "Children’s Privacy" [level=2] [ref=f2e249]
+        - paragraph [ref=f2e250]: The App is a business tool for Shopify merchants. It is not meant for children, and we do not knowingly collect personal data from anyone under 16.
+      - generic [ref=f2e251]:
+        - generic [ref=f2e252]:
+          - generic [ref=f2e253]: "13"
+          - heading "Changes to This Policy" [level=2] [ref=f2e254]
+        - paragraph [ref=f2e255]: We may update this policy when the App’s features or our data practices change, or to meet legal or Shopify requirements. The “Last updated” date at the top shows the current version. If a change affects what data the App accesses, we will also update the App’s permissions, which Shopify asks you to approve.
+      - generic [ref=f2e256]:
+        - generic [ref=f2e257]: "14"
+        - heading "Contact Us" [level=2] [ref=f2e258]
+        - paragraph [ref=f2e259]: "Questions about this policy or how the App handles data? Email us:"
+        - generic [ref=f2e260]:
+          - link "tidystack.dlstudio@gmail.com" [ref=f2e261] [cursor=pointer]:
+            - /url: mailto:tidystack.dlstudio@gmail.com
+          - generic [ref=f2e265]: "Company: DL Studio"
+  - contentinfo [ref=f2e266]:
+    - generic [ref=f2e267]:
+      - generic [ref=f2e274]:
+        - generic [ref=f2e275]: DL Studio
+        - generic [ref=f2e276]: SHOPIFY APPS · THEMES
+      - paragraph [ref=f2e277]: © 2026 DL Studio. TidyStack is an independent app and is not affiliated with or endorsed by Shopify Inc.
